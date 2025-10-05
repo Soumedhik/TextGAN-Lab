@@ -1,0 +1,39 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.env
+.venv
+env/
+venv/
+ENV/
+
+# Python tooling
+.idea/
+.vscode/
+.mypy_cache/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Jupyter notebooks
+.ipynb_checkpoints/
+*.nbconvert.ipynb
+
+# Data artifacts
+*.csv
+*.tsv
+*.jsonl
+*.h5
+*.hdf5
+*.pkl
+artifacts/
+
+# OS / editor clutter
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
